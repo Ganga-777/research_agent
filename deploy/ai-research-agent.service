@@ -1,0 +1,16 @@
+# systemd service for an Ubuntu server. Install steps are in README.md.
+[Unit]
+Description=AI Research Assistant
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/ai-research-agent
+ExecStart=/home/ubuntu/ai-research-agent/.venv/bin/python run.py
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,27 @@
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+font = "'Public Sans':https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap, sans-serif"
+headingFontWeights = [700, 650, 600]
+headingFontSizes = ["2rem", "1.35rem", "1.1rem"]
+baseRadius = "6px"
+primaryColor = "#1F4B99"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F4F8"
+textColor = "#1C2733"
+linkColor = "#1F4B99"
+borderColor = "#D3DBE5"
+showWidgetBorder = true
+# The highlighter: marks citations and the step that is running, nothing else.
+yellowBackgroundColor = "#FFE873"
+yellowTextColor = "#1C2733"
+
+[theme.sidebar]
+backgroundColor = "#F1F4F8"
+secondaryBackgroundColor = "#E3E9F1"

@@ -1,0 +1,19 @@
+# Render Blueprint. One free web service runs both the API and the dashboard, because free
+# services cannot receive private network traffic from each other.
+services:
+  - type: web
+    name: ai-research-assistant
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python run.py
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false # Render asks for the value when you create the Blueprint
+      - key: TAVILY_API_KEY
+        sync: false
+      - key: APP_PASSWORD
+        generateValue: true # look it up under Environment in the Render dashboard
+      - key: FRONTEND_HOST
+        value: 0.0.0.0
